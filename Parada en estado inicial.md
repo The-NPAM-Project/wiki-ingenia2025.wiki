@@ -2,7 +2,7 @@ Parada en estado inicial.[^1]
 
 En este estado debería haber un chequeo que compruebe que todo esté correcto (conexiones, posición del robot...)
 
-Una vez realizado, queda a la espera de recibir la orden de la puesta en marcha, en ese momento pasará a [F2](F2.md). 
+Una vez realizado, queda a la espera de recibir la orden de la puesta en marcha, en ese momento pasará a [Marcha de preparación](Marcha%20de%20preparación.md). 
 
 La orden incluye un archivo .gcode con las trayectorias definidas. [^2]
 

@@ -3,7 +3,7 @@ En el estado de rearme se da tiempo a las personas que están en el laboratorio 
 
 Se reactivará el suministro eléctrico en caso de haberse desactivado. 
 
-Una vez terminado, un botón de restart permitirá volver a [A1](A1.md) Parada Inicial. 
+Una vez terminado, un botón de restart permitirá volver a [Parada en estado inicial](Parada%20en%20estado%20inicial.md) Parada Inicial. 
 
 #Paradas 
 

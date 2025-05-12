@@ -5,7 +5,7 @@ En este modo de funcionamiento deben ocurrir paralelamente las siguientes accion
 - Se estará extruyendo material. [^2]
 - Se estará monitorizando la temperatura del extrusor y de la cama. [^3]
 
-Una vez se haya finalizado la ejecución de la trayectoria completa se dejará de extruir y se pasará al modo [A2](A2.md) parada de fin de ciclo. 
+Una vez se haya finalizado la ejecución de la trayectoria completa se dejará de extruir y se pasará al modo [Parada de fin de ciclo](Parada%20de%20fin%20de%20ciclo.md) parada de fin de ciclo. 
 
 #Producción 
 

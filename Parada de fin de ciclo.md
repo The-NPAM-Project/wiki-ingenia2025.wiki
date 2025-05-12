@@ -2,7 +2,7 @@ Parada de fin de ciclo[^1]
 
 En este modo de funcionamiento se lleva al robot a una posición segura. Al mismo tiempo, se enfrían[^2] la cama y el extrusor. 
 
-Una vez se haya enfriado y el robot esté en una posición segura, se retorna a [A1](A1.md) Parada en estado inicial. 
+Una vez se haya enfriado y el robot esté en una posición segura, se retorna a [Parada en estado inicial](Parada%20en%20estado%20inicial.md) Parada en estado inicial. 
 
 #Paradas 
 
